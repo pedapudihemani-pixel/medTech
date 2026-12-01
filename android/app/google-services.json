@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189272676916",
+    "project_id": "med-tech-2c81b",
+    "storage_bucket": "med-tech-2c81b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189272676916:android:ab8592a386d2961b7f4861",
+        "android_client_info": {
+          "package_name": "com.medtech.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_v7z9RSvVyOK2pmKR7Q7EwcOtFOF3RiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
